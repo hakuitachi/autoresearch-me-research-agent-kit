@@ -1,0 +1,22 @@
+Reviewer-Grade AI Research Agent Kit — Free License (v1.0.1)
+
+Copyright (c) 2026 AutoResearch (https://autoresearch.me). All rights reserved.
+
+FREE LICENSE GRANT:
+AutoResearch provides this kit free of charge. You are granted a free, non-exclusive license to download, install, modify, and use this kit for your own personal and research-group workflows across your manuscripts, theses, grant proposals, and codebases.
+
+PERMITTED USES:
+- Use all skills, rubrics, scripts, and rules in your own research projects.
+- Customize SKILL.md files, rules, and Python scripts for your own workflow or your research group's internal workflow.
+- Share the kit within your research group, keeping this license notice intact.
+
+RESTRICTIONS:
+- You may NOT resell the kit files (in original or modified form) or bundle them into a paid product, paid course, or marketplace listing.
+- You may NOT misrepresent the authorship or origin of the kit.
+- Retain this license notice in copies or adaptations of the kit files.
+
+DISCLAIMER OF WARRANTY:
+THIS KIT IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND. IT DOES NOT GUARANTEE MANUSCRIPT ACCEPTANCE AT ANY JOURNAL OR CONFERENCE. AUTORESEARCH IS NOT LIABLE FOR EDITORIAL DECISIONS OR SUBMISSION OUTCOMES. Users remain responsible for academic integrity and for complying with the generative-AI and peer-review confidentiality policies of their target venue.
+
+Project page: https://autoresearch.me/research-agent-kit/
+Contact: support@autoresearch.me

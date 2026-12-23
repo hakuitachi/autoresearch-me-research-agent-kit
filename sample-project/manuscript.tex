@@ -1,0 +1,50 @@
+\documentclass[journal]{IEEEtran}
+\usepackage{booktabs}
+\usepackage{amsmath}
+\begin{document}
+
+\title{Synthetic Demo: Lightweight Vibration Fault Diagnosis Under Domain Shift}
+\author{Anonymous Authors}
+\maketitle
+
+\begin{abstract}
+We present LiteDiagNet, the first ever universal framework for industrial bearing fault diagnosis.
+Our method significantly outperforms all prior approaches and proves robust generalization across operating loads.
+\end{abstract}
+
+\section{Introduction}
+Rotating machinery fault diagnosis has been widely studied~\cite{smith2023bearing,missingkey2026}.
+However, existing models struggle under cross-load transfer~\cite{lee2024transfer}.
+In this paper, we propose LiteDiagNet, which achieves state-of-the-art accuracy on the the synthetic benchmark.
+% TODO: replace placeholder complexity note before submission
+
+\section{Method}
+As illustrated in Fig.~\ref{fig:arch-missing}, our encoder extracts spectral features.
+Main quantitative comparisons are summarized in Table~\ref{tab:main-results}.
+
+\begin{table}[t]
+\centering
+\caption{Main accuracy comparison on Bearing-A and Bearing-B.}
+\label{tab:main-results}
+\begin{tabular}{lcc}
+\toprule
+Method & Bearing-A & Bearing-B \\
+\midrule
+ResNet-1D & 91.2 & 84.5 \\
+LiteDiagNet (Ours) & 95.8 & 90.1 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[t]
+\centering
+% Placeholder figure intentionally missing caption and unreferenced
+\label{fig:orphan-plot}
+\end{figure}
+
+\section{Conclusion}
+LiteDiagNet always eliminates domain shift and guarantees real-time deployment.
+
+\bibliographystyle{IEEEtran}
+\bibliography{references}
+\end{document}

@@ -1,0 +1,12 @@
+---
+description: Maintain publication-grade LaTeX conventions, consistent math notation, and calm, evidence-first rebuttal prose.
+globs: ["**/*.tex", "**/rebuttal*.md", "**/response*.md"]
+alwaysApply: false
+---
+
+# Rule 04 — LaTeX & Peer-Review Writing Style
+
+1. **LaTeX Hygiene**: Every `\ref{}` / `\eqref{}` must match a defined `\label{}`; every figure and table must be referenced in body text; use `booktabs` (`\toprule`, `\midrule`, `\bottomrule`) for tables; protect acronyms in BibTeX titles with `{...}`.
+2. **Notation Consistency**: Define every symbol on first use; keep scalars italic (`x`), vectors bold lowercase (`\mathbf{x}`), matrices bold uppercase (`\mathbf{X}`).
+3. **Rebuttal Tone**: Never blame a reviewer ("as we already wrote", "the reviewer misunderstood"). Lead every response with the concrete revision or new evidence, cite the exact modified section/page, and keep tone objective and appreciative.
+4. Run `python3 scripts/check_latex_preflight.py --tex <file.tex>` before submission.

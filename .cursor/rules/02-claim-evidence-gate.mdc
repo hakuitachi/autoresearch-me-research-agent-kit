@@ -1,0 +1,14 @@
+---
+description: Prevent overclaiming in academic manuscripts by requiring concrete evidence for strong claims and statistical wording.
+globs: ["**/*.tex", "**/*.md"]
+alwaysApply: false
+---
+
+# Rule 02 — Claim-to-Evidence Gate
+
+Before accepting or generating strong claim wording in a manuscript:
+- **"significant" / "significantly"**: Require a named statistical test, p-value threshold, or non-overlapping confidence interval across multiple seeds. Otherwise rewrite to "consistent improvement" or "higher mean".
+- **"state-of-the-art" / "outperforms all baselines"**: Scope strictly to the evaluated benchmarks and compared baselines (e.g., "outperforms the evaluated baselines on Benchmarks A and B").
+- **"first" / "novel" / "no prior work"**: Narrow to the exact verifiable combination of constraints, or soften to "to the best of our knowledge".
+- **"proves" / "guarantees"**: Reserve strictly for formal mathematical theorems with proofs in the paper.
+- Run `python3 scripts/check_claim_evidence.py --file <manuscript>` before finalizing edits.

@@ -1,0 +1,12 @@
+---
+description: Enforce strict academic integrity — zero fabricated citations, DOIs, experimental metrics, or statistical results across all research files.
+globs: ["**/*.tex", "**/*.bib", "**/*.md", "**/*.py"]
+alwaysApply: true
+---
+
+# Rule 01 — Academic Integrity & Anti-Hallucination
+
+1. **Zero Fabricated Citations**: Never invent a paper title, author name, venue, publication year, arXiv ID, or DOI. If a reference is not present in the workspace's `.bib` file or confirmed via an explicit verification step, write `[UNVERIFIED-CITATION]` and ask the author to supply the source.
+2. **Zero Fabricated Metrics**: Never invent accuracy, F1, RMSE, p-values, confidence intervals, runtime, or ablation rows. Use `[PENDING EXP]` for unrun experiments.
+3. **Numerical Parity**: Whenever editing Abstract, Introduction, or Conclusion prose, cross-check quoted numbers against the actual LaTeX tables or CSV files in the repo.
+4. **Confidentiality**: When helping a user review someone else's unpublished manuscript, remind them to follow the venue's confidentiality and generative-AI policy.

@@ -1,0 +1,13 @@
+---
+description: Enforce reproducible ML/engineering experiment code — deterministic seeding, leakage-free splits, pinned deps, and zero hardcoded paths.
+globs: ["**/*.py", "**/*.yaml", "**/*.yml", "**/*.sh"]
+alwaysApply: false
+---
+
+# Rule 03 — Experimental Reproducibility Guard
+
+When writing or editing research training/evaluation code:
+1. **No Data Leakage**: Never fit scalers, imputers, PCA, or feature selectors on the full dataset before train/val/test splitting. For time-series, patient, or machine/bearing data, split by entity or time — never random row splits over overlapping windows.
+2. **Explicit Seeding**: Accept `--seed` via CLI/config and seed Python `random`, `numpy`, and ML frameworks (`torch`/`jax`) deterministically.
+3. **No Hardcoded User Paths**: Never hardcode `/home/<user>`, `/Users/<user>`, or `C:\Users\...`; use CLI arguments or environment variables.
+4. **Result Logging**: Save per-seed raw metrics to CSV/JSON so `scripts/results_to_latex_table.py` can compute mean ± std automatically.
