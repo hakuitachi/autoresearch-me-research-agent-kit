@@ -7,6 +7,8 @@ The image above is a rendering of an actual terminal session recorded on 2026-12
 
 > Free kit by [AutoResearch](https://autoresearch.me/) · Project page and ZIP download: <https://autoresearch.me/research-agent-kit/> · Not affiliated with `karpathy/autoresearch`.
 
+GitHub Release: [v1.0.1](https://github.com/hakuitachi/autoresearch-me-research-agent-kit/releases/tag/v1.0.1) · Source zip: [v1.0.1.zip](https://github.com/hakuitachi/autoresearch-me-research-agent-kit/archive/refs/tags/v1.0.1.zip)
+
 **Guides that go with this kit:**
 - [Pre-submission checklist for ML and engineering papers](https://autoresearch.me/research-agent-kit/pre-submission-checklist-ml-engineering-papers/)
 - [Verify BibTeX entries and DOIs before submission](https://autoresearch.me/research-agent-kit/verify-bibtex-doi-references-before-submission/)
