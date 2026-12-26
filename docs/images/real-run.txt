@@ -1,0 +1,85 @@
+$ python3 evals/run_eval_checks.py
+[PASS] Eval 01: verify_bibtex.py — missing=1, dup=1, unused=1
+[PASS] Eval 02: check_claim_evidence.py — flags=8, unanchored=7
+[PASS] Eval 03: check_latex_preflight.py — total_issues=5
+[PASS] Eval 04: results_to_latex_table.py — booktabs + bold best + underline runner-up
+[PASS] Eval 05: reproducibility_audit.py — score=25/100, leakage=1, paths=1
+[PASS] Eval 06: seed_env_snapshot.py — python=3.13.5
+[PASS] Eval 07: 14 SKILL.md integrity — found=14, invalid=0
+[PASS] Eval 08: adapters & install.sh --dry-run — mdc=4, rubrics=4
+
+Summary: 8/8 eval checks passed.
+
+$ python3 scripts/verify_bibtex.py --bib sample-project/references.bib --tex sample-project/manuscript.tex
+# BibTeX & Citation Verification Report
+
+- **BibTeX file**: `sample-project/references.bib` (4 entries)
+- **LaTeX file**: `sample-project/manuscript.tex` (3 unique cited keys)
+- **Online DOI/arXiv check**: SKIPPED (offline mode — pass --online to query Crossref/arXiv)
+
+## Summary Counts
+- Missing citation keys (in .tex but not .bib): **1**
+- Duplicate keys in .bib: **1**
+- Unused .bib entries: **1**
+- Incomplete metadata entries: **1**
+- DOI/identifier warnings: **2**
+
+## Missing Citation Keys (BLOCKER)
+- `missingkey2026`
+
+## Duplicate BibTeX Keys (BLOCKER)
+- `smith2023bearing`
+
+## Incomplete Entries
+- `lee2024transfer` (@inproceedings): missing `year`
+
+## DOI / Identifier Warnings
+- `lee2024transfer`: Missing DOI/arXiv identifier
+- `smith2023bearing`: Missing DOI/arXiv identifier
+
+## Unused BibTeX Entries
+- `unused2022baseline`
+
+
+$ python3 scripts/check_latex_preflight.py --tex sample-project/manuscript.tex
+# LaTeX Preflight Report
+
+- **File**: `sample-project/manuscript.tex`
+- **Total issues found**: **5**
+
+- Undefined `\ref`/`\eqref`: **1**
+- Unreferenced `\label`s: **1**
+- Leftover draft markers (TODO/FIXME/TBD): **1**
+- Doubled words: **1**
+- Figure/Table missing caption or label: **1**
+
+## Undefined References (BLOCKER)
+- `fig:arch-missing`
+
+## Unreferenced Labels
+- `fig:orphan-plot`
+
+## Leftover Draft Markers
+- Line 19 (`TODO`): % TODO: replace placeholder complexity note before submission
+
+## Doubled Words
+- Line 18 (`the the`): In this paper, we propose LiteDiagNet, which achieves state-of-the-art accuracy on the the synthetic benchmark.
+
+## Figure / Table Caption or Label Issues
+- Float #2 (`figure`): missing caption
+
+
+$ bash install.sh --target /tmp/kit-run/paper3 --tool claude
+=== Reviewer-Grade AI Research Agent Kit v1.0.1 Installer ===
+Source : /workspace/research-plugins/autoresearch-me-research-agent-kit
+Target : /tmp/kit-run/paper3
+Tools  : claude
+Mode   : INSTALL
+
+
+Done. Next steps:
+  1. Open /tmp/kit-run/paper3 in Claude Code, Cursor, or Codex.
+  2. Run a quick preflight: python3 research-kit/scripts/check_latex_preflight.py --help
+
+$ find /tmp/kit-run/paper3/.claude/skills -mindepth 1 -maxdepth 1 -type d | wc -l
+14
