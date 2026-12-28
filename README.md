@@ -116,6 +116,7 @@ This repository stays free under [LICENSE.txt](LICENSE.txt). These links do not 
 
 - Free browser tools: [BibTeX checker](https://draftledger.store/tools/bibtex-checker) and [LaTeX anonymization checker](https://draftledger.store/tools/latex-anonymization-checker)
 - Free VS Code / Cursor extensions on Open VSX: [CiteCheck for BibTeX](https://open-vsx.org/extension/draftledger/citecheck-bibtex) and [LaTeX Preflight](https://open-vsx.org/extension/draftledger/latex-preflight)
+- Tutorials: [checking a BibTeX file for retracted papers with CiteCheck](https://gist.github.com/hakuitachi/b0bf54083db74b1cf77f1b96fb97d0e3) and [checking a LaTeX manuscript before submission with LaTeX Preflight](https://gist.github.com/hakuitachi/476784c4866b2cc89ab6870c59a4b446)
 - Paid bundle, separate from this free kit: [Complete Academic Publishing Bundle](https://draftledger.store/products/complete-academic-publishing-bundle) ($59, eight academic kits)
 
 ## Quick Verification (2 Minutes)
